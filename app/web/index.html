@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Складской запас — калькулятор</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/">Складской запас</a>
+      <nav aria-label="Разделы"><a href="/" aria-current="page">Калькулятор</a><a href="/pitch">Презентация ↗</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Планирование заказа</h1>
+      <p>Размер партии и страховой запас для одного товара при случайном спросе.</p>
+    </div>
+    <div class="workspace">
+      <form class="panel parameters" id="parameters">
+        <div class="panel-head"><h2>Параметры склада</h2><button class="text-button" type="button" id="demo">Загрузить пример</button></div>
+        <div id="fields" class="fields"></div>
+        <fieldset>
+          <legend>Спрос за время поставки</legend>
+          <table>
+            <thead><tr><th scope="col">Спрос, шт.</th><th scope="col">Вероятность</th><th scope="col"><span class="sr-only">Действия</span></th></tr></thead>
+            <tbody id="demand"></tbody>
+          </table>
+          <div class="row-controls"><button class="text-button" id="add-scenario" type="button">+ Сценарий</button><span id="probability-total"></span></div>
+        </fieldset>
+        <label class="method">Метод решения
+          <select id="method">
+            <option value="compare">Оба метода с проверкой совпадения</option>
+            <option value="broken-lines">Метод ломаных</option>
+            <option value="lagrange">Метод Лагранжа</option>
+          </select>
+        </label>
+        <button class="primary" type="submit" id="calculate">Рассчитать</button>
+        <p class="error" id="error" role="alert" hidden></p>
+      </form>
+      <section class="results" aria-labelledby="results-title">
+        <div class="panel-head"><h2 id="results-title">Результаты расчёта</h2><button class="secondary" type="button" id="export" disabled>Скачать JSON</button></div>
+        <p id="status" role="status">Загружаем учебный пример…</p>
+        <div id="result-content" hidden>
+          <div id="plans" class="plans"></div>
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Затраты от размера партии</h3>
+              <label class="zoom"><input type="checkbox" id="full-range"> Весь диапазон</label>
+            </div>
+            <div class="chart-legend"><span>По ожиданию</span><span>По худшему сценарию</span></div>
+            <div id="chart"></div>
+          </div>
+          <details class="panel log">
+            <summary>Журнал расчёта и проверка ограничений</summary>
+            <div id="log"></div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
