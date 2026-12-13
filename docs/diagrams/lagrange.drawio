@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="lagrange">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="755" pageHeight="675">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Метод Лагранжа по гладким участкам" style="text;html=0;align=start;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Начало" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=1;arcSize=100;" vertex="1" parent="1">
+          <mxGeometry x="230" y="51" width="220" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Ввести f, U, узлы изломов" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;" vertex="1" parent="1">
+          <mxGeometry x="199" y="108" width="282" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Упорядочить границы&#10;записать их в кандидаты" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=0;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="191" y="175" width="298" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Остался гладкий&#10;участок?" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rhombus;" vertex="1" parent="1">
+          <mxGeometry x="208" y="260" width="264" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Оценить кандидатов&#10;выбрать лучший план" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=0;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="511" y="282" width="213" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Вернуть решение" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;" vertex="1" parent="1">
+          <mxGeometry x="510" y="361" width="215" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Конец" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=1;arcSize=100;" vertex="1" parent="1">
+          <mxGeometry x="549" y="429" width="137" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Найти внутреннюю стационарную&#10;точку, если она существует" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=0;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="185" y="405" width="310" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Добавить допустимых целых&#10;соседей стационарной точки" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=0;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="185" y="500" width="310" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="87" as="sourcePoint" />
+            <mxPoint x="340" y="108" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="153" as="sourcePoint" />
+            <mxPoint x="340" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="230" as="sourcePoint" />
+            <mxPoint x="340" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="355" as="sourcePoint" />
+            <mxPoint x="340" y="405" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="468" as="sourcePoint" />
+            <mxPoint x="340" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="472" y="307" as="sourcePoint" />
+            <mxPoint x="511" y="307" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="нет" style="text;html=0;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="401" y="284" width="180" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="617" y="334" as="sourcePoint" />
+            <mxPoint x="617" y="361" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="617" y="406" as="sourcePoint" />
+            <mxPoint x="617" y="429" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="да" style="text;html=0;align=start;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="356" y="368" width="180" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="563" as="sourcePoint" />
+            <mxPoint x="340" y="260" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="340" y="605" />
+              <mxPoint x="105" y="605" />
+              <mxPoint x="105" y="247" />
+              <mxPoint x="340" y="247" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
