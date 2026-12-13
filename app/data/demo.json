@@ -1,0 +1,16 @@
+{
+  "annual_demand": 1200,
+  "order_cost": 30,
+  "holding_cost": 12,
+  "shortage_weight": 80,
+  "unit_price": 50,
+  "order_budget": 5000,
+  "capacity": 110,
+  "lead_time_demand": [
+    {"units": 10, "probability": 0.1},
+    {"units": 20, "probability": 0.2},
+    {"units": 30, "probability": 0.4},
+    {"units": 40, "probability": 0.2},
+    {"units": 50, "probability": 0.1}
+  ]
+}
