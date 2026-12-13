@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стратегия пополнения запаса</title>
+  <link rel="stylesheet" href="pitch.css">
+</head>
+<body>
+  <main>
+    <section class="slide cover" id="s1">
+      <div class="content">
+        <p class="discipline">Сквозной проект по МетОпт и ПрИС</p>
+        <h1>Стратегия пополнения запаса</h1>
+        <p class="subtitle">Сколько единиц заказывать и при каком остатке делать новый заказ</p>
+      </div>
+    </section>
+    <section class="slide" id="s2">
+      <div class="content">
+        <h2>Как модель выбирает партию</h2>
+        <p class="subtitle">Один товар, случайный спрос за время поставки</p>
+        <div class="columns">
+          <div>
+            <h3>Годовые затраты</h3>
+            <p class="formula">KD/Q + h(Q/2 + S) + wL(S)</p>
+            <p>Оформление заказов, хранение и штраф за дефицит. Размер партии <i>Q</i> и резерв <i>S</i> ограничены бюджетом и местом.</p>
+          </div>
+          <div>
+            <h3>Два метода поиска</h3>
+            <p><b>Метод ломаных</b> исключает интервалы партий по нижней оценке.</p>
+            <p><b>Метод Лагранжа</b> проверяет границы и целых соседей стационарных точек.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="slide" id="s3">
+      <div class="content">
+        <h2>Что даёт запас под худший спрос</h2>
+        <p class="subtitle">Учебный пример с пятью сценариями, склад на 110 единиц</p>
+        <table>
+          <thead><tr><th scope="col">Показатель</th><th scope="col">По ожиданию</th><th scope="col">По худшему сценарию</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Партия, шт.</th><td>77</td><td>70</td></tr>
+            <tr><th scope="row">Порог заказа, шт.</th><td>40</td><td>50</td></tr>
+            <tr><th scope="row">Страховой запас, шт.</th><td>10</td><td>20</td></tr>
+            <tr><th scope="row">Вероятность поставки без дефицита</th><td>90%</td><td>100%</td></tr>
+            <tr><th scope="row">Ожидаемые затраты, ₽/год</th><td>1 129,53</td><td>1 174,29</td></tr>
+          </tbody>
+        </table>
+        <p class="note">100% относится к пяти указанным сценариям спроса.</p>
+      </div>
+    </section>
+    <section class="slide" id="s4">
+      <div class="content">
+        <h2>Калькулятор показывает компромисс</h2>
+        <div class="columns">
+          <div>
+            <h3>Демонстрация</h3>
+            <ol>
+              <li>Запустить оба метода на учебных данных.</li>
+              <li>Уменьшить склад со 110 до 100 единиц.</li>
+              <li>Сопоставить результаты и скачать JSON.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Проверка</h3>
+            <p>При меньшем складе партии уменьшаются до <b>70</b> и <b>60</b> единиц. Размеры резервов совпадают с первым расчётом.</p>
+            <p>Оба метода сверены с полным перебором на малых задачах.</p>
+          </div>
+        </div>
+        <a class="action" href="/">Открыть калькулятор</a>
+        <a class="action" href="https://github.com/monak23/stock-project">Репозиторий проекта</a>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Слайды">
+    <a href="#s1" aria-label="Слайд 1">1</a><a href="#s2" aria-label="Слайд 2">2</a>
+    <a href="#s3" aria-label="Слайд 3">3</a><a href="#s4" aria-label="Слайд 4">4</a>
+  </nav>
+  <script>
+    if (location.protocol === "file:") {
+      document.querySelector(".action").href = "http://127.0.0.1:8000/";
+    }
+    const slides = [...document.querySelectorAll(".slide")];
+    document.addEventListener("keydown", event => {
+      const shifts = {ArrowRight: 1, ArrowDown: 1, PageDown: 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1};
+      if (!(event.key in shifts) || event.altKey || event.ctrlKey || event.metaKey) return;
+      event.preventDefault();
+      const current = slides.reduce((best, slide, index) =>
+        Math.abs(slide.getBoundingClientRect().top) < Math.abs(slides[best].getBoundingClientRect().top) ? index : best, 0);
+      const next = Math.max(0, Math.min(slides.length - 1, current + shifts[event.key]));
+      slides[next].scrollIntoView();
+    });
+  </script>
+</body>
+</html>
