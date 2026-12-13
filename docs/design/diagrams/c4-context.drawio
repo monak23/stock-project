@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="c4-context">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="850" pageHeight="295">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="C4. Контекст системы" style="text;html=0;align=start;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Кладовщик или студент&#10;[Человек]" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#e7edf7;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="89" y="79" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Складской запас&#10;[Программная система]" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="469" y="79" width="298" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Локальные файлы пользователя&#10;[Источник и приёмник данных]" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#f5f2ea;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="469" y="206" width="298" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="329" y="110" as="sourcePoint" />
+            <mxPoint x="469" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" value="Ввод и просмотр по HTTP" style="text;html=0;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="311" y="85" width="180" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=block;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="618" y="145" as="sourcePoint" />
+            <mxPoint x="618" y="206" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" value="Вход и отчёт JSON" style="text;html=0;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="605" y="168" width="180" height="21" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

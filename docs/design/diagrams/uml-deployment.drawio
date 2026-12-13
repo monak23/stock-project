@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="uml-deployment">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="910" pageHeight="298">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="UML. Развёртывание" style="text;html=0;align=start;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="«device» Компьютер пользователя" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#f7faf6;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="46" y="54" width="820" height="217" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="«execution environment»&#10;Браузер&#10;HTML, CSS и JavaScript" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="83" y="115" width="208" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="«execution environment»&#10;Python 3.9+&#10;Пакет app" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#edf5ef;fontColor=#172e25;fontSize=15;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="383" y="115" width="218" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="«artifact»&#10;JSON-файлы" style="html=0;whiteSpace=wrap;strokeColor=#285c49;fillColor=#fcf6ec;fontColor=#172e25;fontSize=15;shape=document;" vertex="1" parent="1">
+          <mxGeometry x="682" y="115" width="151" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=none;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="291" y="151" as="sourcePoint" />
+            <mxPoint x="383" y="151" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" value="HTTP loopback" style="text;html=0;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="246" y="123" width="180" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" style="strokeColor=#285c49;dashed=0;endArrow=open;edgeStyle=none;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="601" y="151" as="sourcePoint" />
+            <mxPoint x="682" y="151" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="Локальный I/O" style="text;html=0;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="554" y="123" width="180" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Веб-клиент загружает файлы интерфейса со службы расчёта" style="text;html=0;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="400" y="220" width="180" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
